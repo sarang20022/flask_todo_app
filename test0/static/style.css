@@ -1,0 +1,170 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 600px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    padding: 25px;
+    margin: 20px 0;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.add-form, .update-form {
+    display: flex;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    margin-right: 10px;
+    font-size: 16px;
+    min-width: 200px;
+}
+
+input[type="text"]:focus {
+    border-color: #667eea;
+    outline: none;
+}
+
+button {
+    padding: 12px 20px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #5a67d8;
+}
+
+.task-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    background: #f9f9f9;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    flex-wrap: wrap;
+}
+
+.task-content {
+    flex: 2;
+    font-size: 16px;
+    color: #333;
+    min-width: 200px;
+}
+
+.task-date {
+    flex: 1;
+    color: #666;
+    font-size: 14px;
+    min-width: 120px;
+}
+
+.task-actions {
+    flex: 1;
+    text-align: right;
+    min-width: 120px;
+}
+
+.btn-update, .btn-delete, .btn-cancel {
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-left: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-block;
+    transition: all 0.3s;
+}
+
+.btn-update {
+    background: #f0ad4e;
+    color: white;
+}
+
+.btn-delete {
+    background: #d9534f;
+    color: white;
+}
+
+.btn-cancel {
+    background: #5bc0de;
+    color: white;
+    margin-top: 10px;
+}
+
+.btn-update:hover, .btn-delete:hover, .btn-cancel:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+.no-tasks {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    padding: 20px;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+    .add-form, .update-form {
+        flex-direction: column;
+    }
+    
+    input[type="text"] {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    
+    .task-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .task-actions {
+        margin-top: 10px;
+        align-self: flex-end;
+    }
+}
